@@ -9,13 +9,13 @@ import hashlib
 import traceback
 import requests
 
-from recon_engines import ReconEngines
-from database import ReconDatabase
-from cve_correlator import CVECorrelator
-from audio_effects import CyberAudioEngine
-from takeover_auditor import SubdomainTakeoverAuditor
-from header_inspector import DeepHeaderCookieInspector
-from watchlist_monitor import WatchlistStorage
+from engines.recon_engines import ReconEngines
+from db.database import ReconDatabase
+from engines.cve_correlator import CVECorrelator
+from ui.audio_effects import CyberAudioEngine
+from engines.takeover_auditor import SubdomainTakeoverAuditor
+from engines.header_inspector import DeepHeaderCookieInspector
+from engines.watchlist_monitor import WatchlistStorage
 
 
 def _play_tactical_sound(kind="blip"):

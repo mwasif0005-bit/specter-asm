@@ -9,7 +9,7 @@ import random
 from urllib.parse import urljoin
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 
 class ThreatHunterPage(ctk.CTkFrame):

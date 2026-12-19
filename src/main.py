@@ -11,29 +11,29 @@ import requests
 import math
 
 # Custom Modules
-from recon_engines import ReconEngines
-from database import ReconDatabase
-from cve_correlator import CVECorrelator
-from cyber_radar import CyberRadarWidget
-from intel_cascade import IntelCascadePage
-from audio_effects import CyberAudioEngine
-from world_map import CyberWorldMapWidget
-from topology_graph import NetworkTopologyPage
-from ai_threat_brief import AIThreatBriefPage
-from takeover_auditor import SubdomainTakeoverAuditor
-from header_inspector import DeepHeaderCookieInspector
-from watchlist_monitor import WatchlistStorage, WatchlistMonitorPage
-from shadow_copilot import ShadowAICopilotPage
-from forensics_lab import CyberForensicsLabPage
-from threat_hunter import ThreatHunterPage
-from hud_dashboard import MainDashboardPage
-from radar_hud import FullscreenRadarPage
-from cyber_gateway import launch_cyber_gateway
+from engines.recon_engines import ReconEngines
+from db.database import ReconDatabase
+from engines.cve_correlator import CVECorrelator
+from ui.cyber_radar import CyberRadarWidget
+from ui.intel_cascade import IntelCascadePage
+from ui.audio_effects import CyberAudioEngine
+from ui.world_map import CyberWorldMapWidget
+from ui.topology_graph import NetworkTopologyPage
+from ai_copilot.ai_threat_brief import AIThreatBriefPage
+from engines.takeover_auditor import SubdomainTakeoverAuditor
+from engines.header_inspector import DeepHeaderCookieInspector
+from engines.watchlist_monitor import WatchlistStorage, WatchlistMonitorPage
+from ai_copilot.shadow_copilot import ShadowAICopilotPage
+from ui.forensics_lab import CyberForensicsLabPage
+from engines.threat_hunter import ThreatHunterPage
+from ui.hud_dashboard import MainDashboardPage
+from ui.radar_hud import FullscreenRadarPage
+from ui.cyber_gateway import launch_cyber_gateway
 
 
 # Optional Wi-Fi Sentinel support if present
 try:
-    from airspace_sentinel import AirspaceSentinelPage
+    from ui.airspace_sentinel import AirspaceSentinelPage
     HAS_AIRSPACE = True
 except Exception:
     HAS_AIRSPACE = False

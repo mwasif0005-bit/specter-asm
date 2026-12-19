@@ -1,7 +1,7 @@
 import webview
 import threading
 import time
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 GATEWAY_HTML = """<!DOCTYPE html>
 <html lang="en">
@@ -498,3 +498,4 @@ def launch_cyber_gateway(on_auth_success):
 
     if auth_state["authenticated"]:
         on_auth_success()
+

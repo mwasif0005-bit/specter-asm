@@ -5,7 +5,7 @@ import random
 import socket
 import time
 import threading
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 
 class NetworkTopologyPage(ctk.CTkFrame):
@@ -645,3 +645,4 @@ class NetworkTopologyPage(ctk.CTkFrame):
             self.node_detail_lbl.configure(text=f"[{node['category']}]\n{node['detail']}", text_color=node["color"])
         else:
             self.canvas.configure(cursor="")
+

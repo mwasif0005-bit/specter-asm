@@ -2,7 +2,7 @@ import customtkinter as ctk
 import tkinter as tk
 import math
 import random
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 
 class ShadowAICopilotPage(ctk.CTkFrame):

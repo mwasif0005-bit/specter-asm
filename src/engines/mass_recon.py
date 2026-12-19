@@ -4,8 +4,8 @@ import threading
 import time
 import socket
 import math
-from recon_engines import ReconEngines
-from audio_effects import CyberAudioEngine
+from engines.recon_engines import ReconEngines
+from ui.audio_effects import CyberAudioEngine
 
 
 class MassReconQueueModal(ctk.CTkToplevel):

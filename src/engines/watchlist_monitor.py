@@ -3,8 +3,8 @@ import sqlite3
 import json
 import socket
 from datetime import datetime
-from recon_engines import ReconEngines
-from audio_effects import CyberAudioEngine
+from engines.recon_engines import ReconEngines
+from ui.audio_effects import CyberAudioEngine
 
 DB_PATH = "specter_recon.db"
 

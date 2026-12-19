@@ -2,7 +2,7 @@ import customtkinter as ctk
 import tkinter as tk
 import math
 import random
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 
 class AIThreatBriefPage(ctk.CTkFrame):
@@ -609,3 +609,4 @@ class AIThreatBriefPage(ctk.CTkFrame):
         grade = "A plus" if self.is_patched else self.mission_data.get("grade_info", {}).get("grade", "unknown")
         msg = f"AI Threat Briefing ready for {domain}. Overall posture Grade {grade}. Primary finding: {self.top_vector_summary}."
         CyberAudioEngine.speak_tactical(msg)
+

@@ -1,6 +1,6 @@
 import customtkinter as ctk
-from audio_effects import CyberAudioEngine
-from world_map import CyberWorldMapWidget
+from ui.audio_effects import CyberAudioEngine
+from ui.world_map import CyberWorldMapWidget
 
 
 class IntelCascadePage(ctk.CTkFrame):

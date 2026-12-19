@@ -9,7 +9,7 @@ import time
 import re
 import math
 from datetime import datetime
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 
 class AirspaceSentinelPage(ctk.CTkFrame):

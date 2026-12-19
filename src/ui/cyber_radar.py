@@ -3,7 +3,7 @@ import math
 import random
 
 # Audio Engine import
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 class CyberRadarWidget(tk.Canvas):
     def __init__(self, parent, width=220, height=220, bg="#040d07", **kwargs):

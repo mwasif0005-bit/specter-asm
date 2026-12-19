@@ -5,9 +5,9 @@ import json
 import math
 import random
 from datetime import datetime
-from database import ReconDatabase
-from pdf_generator import SecurityReportGenerator
-from mass_recon import MassReconQueueModal
+from db.database import ReconDatabase
+from engines.pdf_generator import SecurityReportGenerator
+from engines.mass_recon import MassReconQueueModal
 
 
 class ExportFormatDialog(ctk.CTkToplevel):

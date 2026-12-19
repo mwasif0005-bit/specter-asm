@@ -9,7 +9,7 @@ import ssl
 import socket
 import urllib.parse
 from datetime import datetime, timezone
-from audio_effects import CyberAudioEngine
+from ui.audio_effects import CyberAudioEngine
 
 
 class CyberForensicsLabPage(ctk.CTkFrame):
